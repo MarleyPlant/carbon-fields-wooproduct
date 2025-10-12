@@ -8,4 +8,4 @@ import { registerContainerType } from '@carbon-fields/core';
  */
 import ProductTypeContainer from './main';
 
-registerContainerType( 'carbon_fields_container_music_product_options_product_data', ProductTypeContainer );
+registerContainerType( 'woo_product_type', ProductTypeContainer );

@@ -57,15 +57,6 @@ class Woo_Product_Type_Container extends Container
 		}
 	}
 
-	/**
-	 * Override the type for JavaScript rendering
-	 * This ensures Carbon Fields JS recognizes this as a post_meta container
-	 */
-	public function get_type()
-	{
-		return 'post_meta';
-	}
-
 	public function get_post_type_visibility()
 	{
 		$all_post_types = get_post_types();
@@ -154,7 +145,6 @@ class Woo_Product_Type_Container extends Container
 		add_action('woocommerce_process_product_meta', array($this, '_save'));
 
 		// Register the custom product type
-		add_action('init', array($this, 'register_product_type'));
 
 		add_filter('woocommerce_product_class', [$this, 'create_product_class'], 10, 2);
 	}
@@ -166,9 +156,8 @@ class Woo_Product_Type_Container extends Container
 		}
 		return $classname;
 	}
-
 	/**
-	 * Enqueue Carbon Fields assets on product pages
+	 * Enqueue Carbon Fields assets and our bundle.js on product pages
 	 */
 	public function enqueue_assets($hook_suffix)
 	{
@@ -176,22 +165,18 @@ class Woo_Product_Type_Container extends Container
 
 		// Only load on product edit pages
 		if ($post_type === 'product' && in_array($pagenow, ['post.php', 'post-new.php'])) {
-			// Force Carbon Fields to enqueue its assets
+			// First, ensure Carbon Fields assets are loaded
 			do_action('carbon_fields_enqueue_scripts');
-		}
-	}
-
-	/**
-	 * Register the custom WooCommerce product type based on container ID
-	 */
-	public function register_product_type()
-	{
-		$product_type = $this->get_id();
-
-		// Include the custom product class file
-		$class_file = plugin_dir_path(__FILE__) . '../../includes/class-wc-product-music.php';
-		if (file_exists($class_file)) {
-			include_once $class_file;
+			
+			// Then enqueue our script with both vendor and core dependencies
+			$script_file = defined('SCRIPT_DEBUG') && SCRIPT_DEBUG ? 'bundle.js' : 'bundle.min.js';
+			wp_enqueue_script(
+				'woomusic-bundle',
+				plugins_url('../../carbon-field-template/build/' . $script_file, __FILE__),
+				array('carbon-fields-vendor', 'carbon-fields-core'), // Include both vendor and core
+				'1.0.0',
+				true
+			);
 		}
 	}
 
