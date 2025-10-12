@@ -1,12 +1,11 @@
 /**
  * External dependencies.
  */
-import { registerFieldType } from '@carbon-fields/core';
+import { registerContainerType } from '@carbon-fields/core';
 
 /**
  * Internal dependencies.
  */
-import './style.scss';
-import YourFieldNameField from './main';
+import ProductTypeContainer from './main';
 
-registerFieldType( 'yourfieldname', YourFieldNameField );
+registerContainerType( 'carbon_fields_container_music_product_options_product_data', ProductTypeContainer );

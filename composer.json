@@ -1,5 +1,5 @@
 {
-    "name": "htmlburger/carbon-field-YOURFIELDNAME",
+    "name": "marleyplant/cfwoo",
     "description": "Carbon Fields extension, that adds a YOURFIELDNAME field type.",
     "keywords": ["wordpress", "carbon-field", "carbon-field-YOURFIELDNAME"],
     "homepage": "http://yourhomepage.example.com",
@@ -12,7 +12,7 @@
             "field.php"
         ],
         "psr-4": {
-            "Carbon_Field_YOURFIELDNAME\\": "core/"
+            "Carbon_Container_WooProductType\\": "core/"
         }
     }
 }
