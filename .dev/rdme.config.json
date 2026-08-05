@@ -1,0 +1,155 @@
+{
+  "name": "carbon-fields-wooproduct",
+  "gitPath": "https://github.com/MarleyPlant/carbon-fields-wooproduct",
+  "description": "A Carbon Fields extension that adds a WooCommerce product type container for managing custom fields on product edit screens.",
+  "sections": [
+    "Shields",
+    "Development",
+    "Brands",
+    "License"
+  ],
+  "sectionconfig": {
+    "Shields": {
+      "order": 0,
+      "GitHub Last Commit": {
+        "name": "GitHub Last Commit",
+        "pathParams": {
+          "user": "MarleyPlant",
+          "repo": "carbon-fields-wooproduct"
+        },
+        "queryParams": {
+          "style": "flat"
+        },
+        "url": "https://img.shields.io/github/last-commit/:user/:repo",
+        "redirect": "https://github.com/MarleyPlant/carbon-fields-wooproduct"
+      },
+      "GitHub Commit Activity": {
+        "name": "GitHub Commit Activity",
+        "pathParams": {
+          "interval": "m",
+          "user": "MarleyPlant",
+          "repo": "carbon-fields-wooproduct"
+        },
+        "queryParams": {
+          "style": "flat"
+        },
+        "url": "https://img.shields.io/github/commit-activity/:interval/:user/:repo",
+        "redirect": "https://github.com/MarleyPlant/carbon-fields-wooproduct"
+      },
+      "GitHub Repo stars": {
+        "name": "GitHub Repo stars",
+        "pathParams": {
+          "user": "MarleyPlant",
+          "repo": "carbon-fields-wooproduct"
+        },
+        "queryParams": {
+          "style": "flat"
+        },
+        "url": "https://img.shields.io/github/stars/:user/:repo",
+        "redirect": "https://github.com/MarleyPlant/carbon-fields-wooproduct/stargazers"
+      },
+      "GitHub forks": {
+        "name": "GitHub forks",
+        "pathParams": {
+          "user": "MarleyPlant",
+          "repo": "carbon-fields-wooproduct"
+        },
+        "queryParams": {
+          "style": "flat"
+        },
+        "url": "https://img.shields.io/github/forks/:user/:repo",
+        "redirect": "https://github.com/MarleyPlant/carbon-fields-wooproduct/network"
+      },
+      "GitHub Issues": {
+        "name": "GitHub Issues",
+        "pathParams": {
+          "variant": "issues",
+          "user": "MarleyPlant",
+          "repo": "carbon-fields-wooproduct"
+        },
+        "queryParams": {
+          "style": "flat"
+        },
+        "url": "https://img.shields.io/github/:variant/:user/:repo",
+        "redirect": "https://github.com/MarleyPlant/carbon-fields-wooproduct/issues"
+      },
+      "GitHub License": {
+        "name": "GitHub License",
+        "pathParams": {
+          "user": "MarleyPlant",
+          "repo": "carbon-fields-wooproduct"
+        },
+        "queryParams": {
+          "style": "flat"
+        },
+        "url": "https://img.shields.io/github/license/:user/:repo",
+        "redirect": "https://github.com/MarleyPlant/carbon-fields-wooproduct/blob/master/LICENSE"
+      },
+      "GitHub repo size": {
+        "name": "GitHub repo size",
+        "pathParams": {
+          "user": "MarleyPlant",
+          "repo": "carbon-fields-wooproduct"
+        },
+        "queryParams": {
+          "style": "flat"
+        },
+        "url": "https://img.shields.io/github/repo-size/:user/:repo",
+        "redirect": "https://github.com/MarleyPlant/carbon-fields-wooproduct"
+      },
+      "GitHub top language": {
+        "name": "GitHub top language",
+        "pathParams": {
+          "user": "MarleyPlant",
+          "repo": "carbon-fields-wooproduct"
+        },
+        "queryParams": {
+          "style": "flat"
+        },
+        "url": "https://img.shields.io/github/languages/top/:user/:repo",
+        "redirect": "https://github.com/MarleyPlant/carbon-fields-wooproduct"
+      }
+    },
+    "Development": {
+      "data": {
+        "depscmd": "composer install && yarn install",
+        "startcmd": "yarn start",
+        "testcmd": "yarn build"
+      },
+      "order": 1
+    },
+    "Brands": {
+      "order": 2,
+      "data": [
+        "wordpress",
+        "woocommerce",
+        "webpack",
+        "babel",
+        "javascript",
+        "sass",
+        "react",
+        "npm",
+        "yarn",
+        "git",
+        "github"
+      ]
+    },
+    "License": {
+      "data": {
+        "name": "GPL-3.0 License",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0",
+        "description": "A copyleft license that requires anyone who distributes this code or a derivative work to make the source available under the same terms, and also provides an express grant of patent rights from contributors to users.",
+        "file": "GPL-3.0.txt"
+      },
+      "order": 3
+    }
+  },
+  "keywords": [
+    "wordpress",
+    "woocommerce",
+    "carbon-fields",
+    "custom-fields",
+    "react"
+  ]
+}
